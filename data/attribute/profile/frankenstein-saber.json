@@ -27,7 +27,7 @@
     "illustrator": "okazaki-takashi",
     "character-voice": "nonaka-ai",
     "major-appearances": "fate-grand-order",
-    "related.profile": "frankenstein"
+    "related.profile": ["frankenstein", "frankenstein-christmas"]
   },
 
   "data": {

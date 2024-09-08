@@ -25,8 +25,9 @@
     "noble-phantasm.parameter": "ex",
     "character-setting": "takenoko-seijin",
     "illustrator": "takenoko-seijin",
-    "character-voice": "ogura-yui",
-    "major-appearances": "fate-extra-ccc-foxtail"
+    "character-voice": "touyama-nao",
+    "major-appearances": "fate-extra-ccc-foxtail",
+    "related.profile": "suzuka-gozen-santa"
   },
 
   "data": {
@@ -56,6 +57,7 @@
     ["star", "class"],
     ["true-name", "gender", "origin", "region", "alignment", "height", "weight"],
     ["strength.parameter", "endurance.parameter", "agility.parameter", "magic.parameter", "luck.parameter", "noble-phantasm.parameter"],
-    ["character-setting", "illustrator", "character-voice", "major-appearances"]
+    ["character-setting", "illustrator", "character-voice", "major-appearances"],
+    ["related.profile"]
   ]
 }
