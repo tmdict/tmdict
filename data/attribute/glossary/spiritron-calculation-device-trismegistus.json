@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "s",
+    "ja": "r",
+    "hiragana": "ri"
+  },
+
+  "data": {
+    "name": {
+      "en": "Spiritron Calculation Device TRISMEGISTUS",
+      "ja": "霊子演算装置 トリスメギストス",
+      "zh": "灵子演算装置特里斯墨吉斯忒斯"
+    }
+  }
+}

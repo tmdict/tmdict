@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "s",
+    "ja": "_",
+    "hiragana": "a"
+  },
+
+  "data": {
+    "name": {
+      "en": "Synopsis",
+      "ja": "あらすじ",
+      "zh": "剧情大纲"
+    }
+  }
+}

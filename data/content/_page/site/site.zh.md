@@ -24,6 +24,12 @@ name: "网站"
 
 ## 更新
 
+**2026-09-13**
+
+我们已将《Fate/Grand Order Original setting material》添加到网站，这份资料包含奈须蘑菇于2014年撰写的FGO早期设定与企划。它收录在Fate/Grand Order展 -星见的回廊-于2026年夏季在东京森艺术中心画廊向到场观众赠送的小册子中。
+
+- 添加《Fate/Grand Order Original setting material》（英文、中文、日文）。
+
 **2025-09-08**
 
 - 添加人物简介: 梅林（Prototype）, 谜之兰丸X, 玛丽·安宁.

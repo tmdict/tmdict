@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "g",
+    "ja": "k",
+    "hiragana": "ke"
+  },
+
+  "data": {
+    "name": {
+      "en": "Game Presentation",
+      "ja": "ゲーム的な見せ方",
+      "zh": "游戏方面的呈现方式"
+    }
+  }
+}

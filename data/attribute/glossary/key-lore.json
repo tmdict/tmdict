@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "k",
+    "ja": "k",
+    "hiragana": "ki"
+  },
+
+  "data": {
+    "name": {
+      "en": "Key Lore",
+      "ja": "基本設定",
+      "zh": "基础设定"
+    }
+  }
+}

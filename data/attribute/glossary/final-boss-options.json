@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "f",
+    "ja": "r",
+    "hiragana": "ra"
+  },
+
+  "data": {
+    "name": {
+      "en": "Final Boss Options",
+      "ja": "ラスボス案",
+      "zh": "最终BOSS方案"
+    }
+  }
+}

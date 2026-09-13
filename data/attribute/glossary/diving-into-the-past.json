@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "d",
+    "ja": "k",
+    "hiragana": "ka"
+  },
+
+  "data": {
+    "name": {
+      "en": "Diving into the Past",
+      "ja": "過去へのダイブ",
+      "zh": "潜入过去"
+    }
+  }
+}

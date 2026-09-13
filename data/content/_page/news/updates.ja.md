@@ -6,6 +6,12 @@ weight: 1
 name: "サイト更新"
 ---
 
+### 2026-09-13
+
+We’ve added *Fate/Grand Order Original setting material*, a collection of early FGO setting notes and plans written by Nasu in 2014, to the site. It was included in a booklet given to visitors at the Fate/Grand Order exhibition -stargazer- at Tokyo’s Mori Arts Center Gallery in summer 2026.
+
+- Added Fate/Grand Order Original setting material (English, Chinese, Japanese).
+
 ### 2025-09-08
 
 - Added missing character profiles: Merlin (Prototype), Mysterious Ranmaru X, Mary Anning.

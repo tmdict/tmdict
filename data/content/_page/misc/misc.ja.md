@@ -141,4 +141,7 @@ name: "その他"
   <tr id="2023tmbm">
     <td>2023-07-26<br /><span class="source">TYPE-MOON BOOKS material</span>: <span class="glossary">ロード・エルメロイⅡ世の冒険用語集</span>, <span class="page">pp.22–25</span></td>
   </tr>
+  <tr id="2026fgostargazer">
+    <td>2026-07-17<br /><span class="source">Fate/Grand Order展 -星見の回廊- 小冊子</span>: <span class="glossary">Fate/Grand Order Original setting material</span>, <span class="page">pp.2–5</span></td>
+  </tr>
 </table>

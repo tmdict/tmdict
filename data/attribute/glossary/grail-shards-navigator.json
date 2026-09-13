@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "g",
+    "ja": "s",
+    "hiragana": "se"
+  },
+
+  "data": {
+    "name": {
+      "en": "Grail Shards: Navigator",
+      "ja": "聖杯の欠片～ナビ",
+      "zh": "圣杯的碎片～导航"
+    }
+  }
+}

@@ -141,4 +141,7 @@ name: "其他"
   <tr id="2023tmbm">
     <td>2023-07-26<br /><span class="source">TYPE-MOON BOOKS material</span>: <span class="glossary">君主·埃尔梅罗二世历险记用语辞典</span>, <span class="page">pp.22–25</span></td>
   </tr>
+  <tr id="2026fgostargazer">
+    <td>2026-07-17<br /><span class="source">Fate/Grand Order展 -星见的回廊- 小册子</span>: <span class="glossary">Fate/Grand Order Original setting material</span>, <span class="page">pp.2–5</span></td>
+  </tr>
 </table>

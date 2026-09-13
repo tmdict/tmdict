@@ -141,4 +141,7 @@ Below is a list of all Type-Moon glossaries currently available (as far as we kn
   <tr id="2023tmbm">
     <td>2023-07-26<br /><span class="source">TYPE-MOON BOOKS material</span>: <span class="glossary">The Adventures of Lord El-Melloi II Glossary</span>, <span class="page">pp.22–25</span></td>
   </tr>
+  <tr id="2026fgostargazer">
+    <td>2026-07-17<br /><span class="source">FGO Exhibition -stargazer- booklet</span>: <span class="glossary">Fate/Grand Order Original setting material</span>, <span class="page">pp.2–5</span></td>
+  </tr>
 </table>

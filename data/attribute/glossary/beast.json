@@ -1,0 +1,17 @@
+{
+  "type": "glossary",
+
+  "attribute": {
+    "en": "b",
+    "ja": "h",
+    "hiragana": "hi"
+  },
+
+  "data": {
+    "name": {
+      "en": "Beast",
+      "ja": "ビースト",
+      "zh": "Beast"
+    }
+  }
+}
