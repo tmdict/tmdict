@@ -1,0 +1,17 @@
+{
+  "type": "source",
+  "releaseDate": "2026-07-17",
+  "weight": 20260700,
+
+  "attribute": {
+    "work": "fate-go"
+  },
+
+  "data": {
+    "name": {
+      "en": "FGO exhibition -stargazer- booklet",
+      "ja": "Fate/Grand Order展 -星見の回廊- 小冊子",
+      "zh": "Fate/Grand Order展 -星见的回廊- 小冊子"
+    }
+  }
+}
