@@ -11,7 +11,7 @@ translation: "ComunCoutinho"
 
 Mage King Solomon’s repudiation of mankind.
 The old HCSO researchers sending Laplaces to the BC era caused Solomon to find out about the future, and be enraged at the facts that magecraft died out and humanity became the prime species.
-After steeling his heart with feelings about the inevitability of their demise, he broke the Holy Grail into pieces and derailed history, all in attempt to change the future.
+After steeling his heart with feelings about the inevitability of their demise, he broke the Holy Grail into pieces and derailed history, all in an attempt to change the future.
 The launch of LAPLACE made it impossible for Solomon to alter the results of history up to 2015, thus, he resorted to turning the Holy Grail into singularities to derail history. Something to that effect.
 
 ### B:

@@ -8,14 +8,14 @@ translation: "ComunCoutinho"
 ---
 
 Generally follows the same standards as their portrayal in _Fate/stay night_.
-The near-future setting share a lot of its visual identity with _EXTRA_, but _EXTRA_ is secondary to the franchise, so no need to stick to “Heroic Spirits replicated as data” in other, unrelated spin-off titles.
+The near-future setting shares a lot of its visual identity with _EXTRA_, but _EXTRA_ is secondary to the franchise, so no need to stick to “Heroic Spirits replicated as data” in other, unrelated spin-off titles.
 
 ### Servant status
 
 Heroic Spirits will appear under one of the conditions below. More options may be invented later.
 
 A: Heroic Spirits already existing in Servant form by the start of the game. Can be summoned from the game’s Summon menu.
-B: Heroic Spirits that turn into Servants when defeated. They will appear as enemies in each story chapter and switch status to A when defeated. Consider them Servants placed under a lock due the villains tampering with history.
+B: Heroic Spirits that turn into Servants when defeated. They will appear as enemies in each story chapter and switch status to A when defeated. Consider them Servants placed under a lock due to the villains tampering with history.
 C: Heroic Spirits you can’t make into a Servant even when you defeat them. Bosses.
 
 ### On the depiction of Noble Phantasms

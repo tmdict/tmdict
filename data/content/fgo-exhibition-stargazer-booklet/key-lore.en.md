@@ -70,7 +70,7 @@ You’d expect it to take the appearance of a miniature Earth, but nope, it look
 
 A special kit of lenses made to peer into the Earth Model.
 Although they can’t be used to glean detailed information on the future, they do enable a good read on the level of civilization progress on any specific region.
-While the results weren’t the exactly what was intended, they serve as evidence that mankind is still alive 100 years later.
+While the results weren’t exactly what was intended, they serve as evidence that mankind is still alive 100 years later.
 
 ### TRISMEGISTUS
 

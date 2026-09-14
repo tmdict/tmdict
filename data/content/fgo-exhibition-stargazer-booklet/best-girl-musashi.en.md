@@ -18,7 +18,7 @@ With the help of a virtuous monk and an obnoxious old sword saint who actually n
 The Bounded Field’s name will be “Grand Anti-Celestial Demon Anti-Swordmaster Bounded Field/Ganryuujima.”
 //Dropping the name Ganryuujima here will be the big clue that lets the player find out the creature was Musashi.
 With Ganryuujima in effect, the black flames are extinguished from the Celestial Demon, revealing Musashi’s body. She looks like a five-armed critter. As gross as Master Jugei from *Kekkai Sensen*. Several parts of her body have holes from which you can see the universe inside.
-If you somehow manage to defeat her, her ugly body splits in two, revealing our two-armed buddy Musashi, a gorgeous swordswoman soon be smitten with the player character, as she wields two swords to swing both ways.
+If you somehow manage to defeat her, her ugly body splits in two, revealing our two-armed buddy Musashi, a gorgeous swordswoman soon to be smitten with the player character, as she wields two swords to swing both ways.
 
 But that didn’t happen. It didn’t happen, Rock{{n1}}. (Only this sentence was added in 2026.)
 

@@ -38,7 +38,7 @@ TMdictはエンサイクロペディアやWikiのような総合的な情報サ�
 - <span class="highlight">月姫用語辞典:</span> <a href="http://forums.nrvnqsr.com/showthread.php/4880-Mcjon01-Translates-Things">Mcjon01</a> / <a href="http://www02.eyny.com/?4915225">譯月漢化小组</a>
 - <span class="highlight">月姫用語辞典（カラフルMOON）:</span> RHuot / <a href="https://bbs.sumisora.net/read.php?tid=10974953">六条秋分</a>
 - <span class="highlight">月姫用語辞典（MBAC）:</span> <a href="http://forums.nrvnqsr.com/showthread.php/4880-Mcjon01-Translates-Things">Mcjon01</a> / <a href="https://bbs.sumisora.net/read.php?tid=10946479">zqh1985</a>
-- <span class="highlight">月姬用語詞典改訂新版:</span> <a href="http://forums.nrvnqsr.com/showthread.php/4880-Mcjon01-Translates-Things">Mcjon01</a> / <a href="http://www.lightnovel.cn/thread-33199-6-1.html">renshujian0</a>，vt789123，<a href="https://bbs.sumisora.net/read.php?tid=11002936">零色ノ夢</a>
+- <span class="highlight">月姫用語辞典改訂新版:</span> <a href="http://forums.nrvnqsr.com/showthread.php/4880-Mcjon01-Translates-Things">Mcjon01</a> / <a href="http://www.lightnovel.cn/thread-33199-6-1.html">renshujian0</a>，vt789123，<a href="https://bbs.sumisora.net/read.php?tid=11002936">零色ノ夢</a>
 - <span class="highlight">『月姫』作品用語集:</span> <a href="https://www.reddit.com/user/King_of_Padoru">King of Padoru</a> / vt789123
 - <span class="highlight">型月稿本 - 世界 & 月姫キャラ設定:</span> Petrikow, <a href="https://www.reddit.com/u/ComunCoutinho/">ComunCoutinho</a>, <a href="https://forums.nrvnqsr.com/showthread.php/5943-Lord-El-Melloi-II-Case-Files">TwilightsCall</a> / vt789123
 

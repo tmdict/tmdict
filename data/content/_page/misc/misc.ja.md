@@ -49,7 +49,7 @@ name: "その他"
     <td>2004-04-01<br /><span class="source">the Garden of sinners Special Pamphlet</span>: <span class="glossary">空の境界設定用語集</span>, <span class="page">pp.23–44</span></td>
   </tr>
   <tr id="2004tdpptdr">
-    <td>2004-10-22<br /><span class="source">月姫読本 Plus Period</span>: <span class="glossary">月姬用語詞典改訂新版</span>, <span class="page">pp.174–191</span></td>
+    <td>2004-10-22<br /><span class="source">月姫読本 Plus Period</span>: <span class="glossary">月姫用語辞典改訂新版</span>, <span class="page">pp.174–191</span></td>
   </tr>
   <tr id="2004tdppt">
     <td>2004-10-22<br /><span class="source">月姫読本 Plus Period</span>: <span class="glossary">Talk.</span>, <span class="page">pp.192–200</span></td>
