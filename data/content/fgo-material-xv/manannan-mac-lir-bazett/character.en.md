@@ -82,7 +82,7 @@ Fists (rune-enchanted footwear and gloves).
 
 #### Cú Chulainn
 
-A former Servant of hers, kinda weird. He seems both all tangled up and somewhat proud of her at the same.
+A former Servant of hers, kinda weird. He seems both all tangled up and somewhat proud of her at the same time.
 
 #### (For Manannán)
 
