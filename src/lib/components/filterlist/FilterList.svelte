@@ -1,15 +1,15 @@
 <script>
-  import Clear from "$lib/components/svg/Clear.svelte";
-  import Filter from "$lib/components/filterlist/Filter.svelte";
-  import FilterNav from "$lib/components/filterlist/FilterNav.svelte";
-  import List from "$lib/components/filterlist/List.svelte";
+  import Clear from "#lib/components/svg/Clear.svelte";
+  import Filter from "#lib/components/filterlist/Filter.svelte";
+  import FilterNav from "#lib/components/filterlist/FilterNav.svelte";
+  import List from "#lib/components/filterlist/List.svelte";
   import Fuse from "fuse.js";
   import { slide } from "svelte/transition";
   import { untrack } from "svelte";
-  import { store } from "$lib/util/stores.svelte.js";
-  import { highlight } from "$lib/util/highlight.js";
-  import { filterlist } from "$lib/util/filterlist.svelte.js"
-  import APP from "$lib/__generated/constants.json";
+  import { store } from "#lib/util/stores.svelte.js";
+  import { highlight } from "#lib/util/highlight.js";
+  import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, data } = $props();
   let expandFilter = $derived(data.attribute.type !== "glossary");

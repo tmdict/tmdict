@@ -1,10 +1,10 @@
 <script>
-  import Book from "$lib/components/book/Book.svelte";
+  import Book from "#lib/components/book/Book.svelte";
   import { onMount } from 'svelte';
-  import { bookstore } from "$lib/util/stores.svelte.js"
-  import APP from "$lib/__generated/constants.json";
-  import BOOK_DATA from "$lib/__generated/data/book.json";
-  import hashes from "$lib/__generated/hashes.json";
+  import { bookstore } from "#lib/util/stores.svelte.js"
+  import APP from "#lib/__generated/constants.json";
+  import BOOK_DATA from "#lib/__generated/data/book.json";
+  import hashes from "#lib/__generated/hashes.json";
 
   let currentSource = $state("");
   const NEW = "2025";

@@ -1,6 +1,6 @@
 <script>
-  import { store } from "$lib/util/stores.svelte.js"
-  import hashes from "$lib/__generated/hashes.json";
+  import { store } from "#lib/util/stores.svelte.js"
+  import hashes from "#lib/__generated/hashes.json";
 </script>
 
 <svelte:head>

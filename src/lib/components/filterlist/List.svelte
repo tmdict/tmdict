@@ -1,8 +1,8 @@
 <script>
-  import ListGlossaryEntry from "$lib/components/filterlist/ListGlossaryEntry.svelte";
-  import ListProfileEntry from "$lib/components/filterlist/ListProfileEntry.svelte";
-  import SortHeader from "$lib/components/filterlist/SortHeader.svelte";
-  import APP from "$lib/__generated/constants.json";
+  import ListGlossaryEntry from "#lib/components/filterlist/ListGlossaryEntry.svelte";
+  import ListProfileEntry from "#lib/components/filterlist/ListProfileEntry.svelte";
+  import SortHeader from "#lib/components/filterlist/SortHeader.svelte";
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, listType, entryList, i18n, expandFilter = $bindable() } = $props();
 

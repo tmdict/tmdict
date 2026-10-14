@@ -1,6 +1,6 @@
 <script>
-  import Entry from "$lib/components/entry/Entry.svelte";
-  import APP from "$lib/__generated/constants.json";
+  import Entry from "#lib/components/entry/Entry.svelte";
+  import APP from "#lib/__generated/constants.json";
 
   let { data } = $props();
 

@@ -1,7 +1,7 @@
 <script>
   import { slide } from "svelte/transition";
-  import { filterlist } from "$lib/util/filterlist.svelte.js"
-  import APP from "$lib/__generated/constants.json";
+  import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, filterKey, filterValues, i18n } = $props();
   let showFilter = $derived(["en", "star"].includes(filterKey));

@@ -1,14 +1,14 @@
 <script>
-  import ToggleDark from "$lib/components/svg/Moon.svelte";
-  import ToggleLight from "$lib/components/svg/Sun.svelte";
-  import { browser } from '$app/environment';
+  import ToggleDark from "#lib/components/svg/Moon.svelte";
+  import ToggleLight from "#lib/components/svg/Sun.svelte";
+  import { browser } from '$app/env';
   import { afterNavigate } from "$app/navigation";
   import { page } from "$app/state";
-  import { store } from "$lib/util/stores.svelte.js";
-  import APP from "$lib/__generated/constants.json";
-  import topImgBamboo from "$lib/img/top.png?enhanced";
-  import topImgChaldea from "$lib/img/top2.png?enhanced";
-  import topImgShadowBorder from "$lib/img/top3.png?enhanced";
+  import { store } from "#lib/util/stores.svelte.js";
+  import APP from "#lib/__generated/constants.json";
+  import topImgBamboo from "#lib/img/top.png?enhanced";
+  import topImgChaldea from "#lib/img/top2.png?enhanced";
+  import topImgShadowBorder from "#lib/img/top3.png?enhanced";
 
   let { lang = "en" } = $props();
   let spin = $state(false);
@@ -239,6 +239,6 @@
     margin: 10px auto;
     border: 1px solid #e2e2e2;
     border-radius: 5px;
-    background: #fff url("$lib/img/search.svg") no-repeat 6px 6px;
+    background: #fff url("../img/search.svg") no-repeat 6px 6px;
   }
 </style>

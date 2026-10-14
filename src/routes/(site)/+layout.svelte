@@ -1,8 +1,8 @@
 <script>
-  import Theme from "$lib/components/Theme.svelte";
-  import Top from "$lib/components/Top.svelte";
-  import Footer from "$lib/components/Footer.svelte";
-  import { store } from "$lib/util/stores.svelte.js"
+  import Theme from "#lib/components/Theme.svelte";
+  import Top from "#lib/components/Top.svelte";
+  import Footer from "#lib/components/Footer.svelte";
+  import { store } from "#lib/util/stores.svelte.js"
 
   let { data, children } = $props();
 </script>
@@ -31,10 +31,10 @@
   }
 
   #main.bgimg {
-    background-image: url("$lib/img/bg_light.gif");
+    background-image: url("../../lib/img/bg_light.gif");
     background-image: image-set(
-      url("$lib/img/bg_light.avif") type("image/avif"),
-      url("$lib/img/bg_light.gif") type("image/gif")
+      url("../../lib/img/bg_light.avif") type("image/avif"),
+      url("../../lib/img/bg_light.gif") type("image/gif")
     );
   }
 

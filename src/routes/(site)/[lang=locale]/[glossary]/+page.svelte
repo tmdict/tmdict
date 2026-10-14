@@ -1,6 +1,6 @@
 
 <script>
-  import Entry from "$lib/components/entry/Entry.svelte";
+  import Entry from "#lib/components/entry/Entry.svelte";
 
   let { data } = $props();
 

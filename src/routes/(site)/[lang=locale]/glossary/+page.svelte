@@ -1,7 +1,7 @@
 
 <script>
-  import FilterList from "$lib/components/filterlist/FilterList.svelte";
-  import FILTERLIST_DATA from "$lib/__generated/data/glossary/filterlist.json";
+  import FilterList from "#lib/components/filterlist/FilterList.svelte";
+  import FILTERLIST_DATA from "#lib/__generated/data/glossary/filterlist.json";
 
   let { data } = $props();
 </script>

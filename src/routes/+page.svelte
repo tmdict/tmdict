@@ -1,7 +1,7 @@
 <script>
-  import afkj from "$lib/img/link_afkj.png?enhanced";
-  import mhy from "$lib/img/link_mhy.png?enhanced";
-  import tsukikan from "$lib/img/link_tsukikan.png?enhanced";
+  import afkj from "#lib/img/link_afkj.png?enhanced";
+  import mhy from "#lib/img/link_mhy.png?enhanced";
+  import tsukikan from "#lib/img/link_tsukikan.png?enhanced";
 </script>
 
 <svelte:head>
@@ -48,7 +48,7 @@
   }
 
   .enter-block {
-    background: #fff url("$lib/img/enter.png") no-repeat top;
+    background: #fff url("../lib/img/enter.png") no-repeat top;
     padding-top: 184px;
     border-radius: 15px;
   }

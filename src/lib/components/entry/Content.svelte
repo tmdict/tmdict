@@ -1,5 +1,5 @@
 <script>
-  import Metadata from "$lib/components/entry/Metadata.svelte";
+  import Metadata from "#lib/components/entry/Metadata.svelte";
   
   let { lang, data, entryType, entryId } = $props();
   let contentLang = $derived(lang);

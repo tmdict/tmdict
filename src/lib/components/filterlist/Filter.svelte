@@ -1,7 +1,7 @@
 <script>
   import { createEventDispatcher } from "svelte";
-  import { filterlist } from "$lib/util/filterlist.svelte.js"
-  import APP from "$lib/__generated/constants.json";
+  import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, type, filterValues, i18n, expandFilter = $bindable() } = $props();
 

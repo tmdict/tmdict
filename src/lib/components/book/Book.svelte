@@ -1,6 +1,6 @@
 <script>
-  import Top from "$lib/components/book/Top.svelte";
-  import Content from "$lib/components/book/Content.svelte";
+  import Top from "#lib/components/book/Top.svelte";
+  import Content from "#lib/components/book/Content.svelte";
 
   let { book } = $props();
 </script>

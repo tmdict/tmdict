@@ -1,9 +1,9 @@
 <script>
-  import { browser } from "$app/environment";
+  import { browser } from "$app/env";
   import Fuse from "fuse.js";
-  import { highlight } from "$lib/util/highlight.js";
-  import APP from "$lib/__generated/constants.json";
-  import SEARCH_DATA from "$lib/__generated/data/search.json";
+  import { highlight } from "#lib/util/highlight.js";
+  import APP from "#lib/__generated/constants.json";
+  import SEARCH_DATA from "#lib/__generated/data/search.json";
 
   // Get search query and setup
   const minChar = 2;

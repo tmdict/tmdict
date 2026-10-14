@@ -1,6 +1,6 @@
 <script>
   import { page } from '$app/state';
-  import errorImg from "$lib/img/error.png?enhanced";
+  import errorImg from "#lib/img/error.png?enhanced";
 </script>
 
 <svelte:head>

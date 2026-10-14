@@ -1,5 +1,5 @@
 <script>
-  import PAGES from "$lib/__generated/pages.json";
+  import PAGES from "#lib/__generated/pages.json";
 
   let { data } = $props();
 </script>

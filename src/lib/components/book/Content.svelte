@@ -1,7 +1,7 @@
 <script>
-  import EditIcon from "$lib/components/svg/Edit.svelte"
-  import APP from "$lib/__generated/constants.json";
-  import { bookstore } from "$lib/util/stores.svelte.js"
+  import EditIcon from "#lib/components/svg/Edit.svelte"
+  import APP from "#lib/__generated/constants.json";
+  import { bookstore } from "#lib/util/stores.svelte.js"
 
   let { entry } = $props();
   let contentLang = $derived(bookstore.lang);

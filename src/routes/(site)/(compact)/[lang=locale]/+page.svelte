@@ -1,14 +1,14 @@
 <script>
-  import Top from "$lib/components/Top.svelte";
-  import Footer from "$lib/components/Footer.svelte";
-  import { store } from "$lib/util/stores.svelte.js"
-  import APP from "$lib/__generated/constants.json";
-  import PAGES from "$lib/__generated/pages.json";
-  import profileBanner from "$lib/img/banner_profile.png?enhanced";
-  import glossaryBanner from "$lib/img/banner_glossary.png?enhanced";
-  import afkj from "$lib/img/banner_afkj.png?enhanced";
-  import mhy from "$lib/img/banner_mhy.png?enhanced";
-  import tsukikan from "$lib/img/banner_tsukikan.png?enhanced";
+  import Top from "#lib/components/Top.svelte";
+  import Footer from "#lib/components/Footer.svelte";
+  import { store } from "#lib/util/stores.svelte.js"
+  import APP from "#lib/__generated/constants.json";
+  import PAGES from "#lib/__generated/pages.json";
+  import profileBanner from "#lib/img/banner_profile.png?enhanced";
+  import glossaryBanner from "#lib/img/banner_glossary.png?enhanced";
+  import afkj from "#lib/img/banner_afkj.png?enhanced";
+  import mhy from "#lib/img/banner_mhy.png?enhanced";
+  import tsukikan from "#lib/img/banner_tsukikan.png?enhanced";
 
   let { data } = $props();
 

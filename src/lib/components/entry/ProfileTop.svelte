@@ -1,6 +1,6 @@
 <script>
-  import Metadata from "$lib/components/entry/Metadata.svelte";
-  import APP from "$lib/__generated/constants.json";
+  import Metadata from "#lib/components/entry/Metadata.svelte";
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, data } = $props();
   let isHover = $state(false);

@@ -1,5 +1,5 @@
 <script>
-  import APP from "$lib/__generated/constants.json";
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, attribute, content } = $props();
 

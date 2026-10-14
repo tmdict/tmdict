@@ -1,6 +1,6 @@
 <script>
   import { slide } from "svelte/transition";
-  import APP from "$lib/__generated/constants.json";
+  import APP from "#lib/__generated/constants.json";
 
   let { lang, entry, i18n, expandAll = false } = $props();
 
