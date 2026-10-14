@@ -1,23 +1,37 @@
-import cssnano from "cssnano";
 import crypto from "crypto";
-import fs from "fs-extra";
-import postcss from "postcss";
-import atImport from "postcss-import";
+import fs from "fs";
+import { bundle } from "lightningcss";
+import { dirname } from "path";
 import sharp from "sharp";
 import { SitemapStream, streamToPromise } from "sitemap";
 
 import { AppPaths } from "./types.js";
 
+/** Same browser targets Vite uses for the site's own CSS (Chrome 111, Firefox 114, Safari 16.4) */
+const cssTargets = {
+  chrome: 111 << 16,
+  edge: 111 << 16,
+  firefox: 114 << 16,
+  safari: (16 << 16) | (4 << 8),
+  ios_saf: (16 << 16) | (4 << 8),
+};
+
+/** Bundles a stylesheet's @imports and minifies it */
+export function buildCssFile(filename: string): string {
+  return Buffer.from(bundle({ filename, minify: true, targets: cssTargets }).code).toString();
+}
+
 /**
  * @param content Content to be written to output file
  * @param path Directory + filename of output file
  */
-function outputFile(content: string, path: string): void {
-  fs.outputFile(path, content, (err) => {
-    if (err) {
-      return console.log(err);
-    }
-  });
+export function outputFile(content: string, path: string): void {
+  try {
+    fs.mkdirSync(dirname(path), { recursive: true });
+    fs.writeFileSync(path, content);
+  } catch (err) {
+    console.log(err);
+  }
 }
 
 /** Converts PNG to JPG and AVIF */
@@ -88,17 +102,7 @@ export default class Builder {
         const hash = crypto.createHash("md5").update(css).digest("hex");
         console.log(`css: ${file} - hash: ${hash}`);
         hashes[file] = hash;
-        postcss()
-          .use(atImport())
-          .use(cssnano({ preset: ["default", { 
-            discardComments: { removeAll: true } }],
-          }))
-          .process(css, {
-            from: `scripts/css/${file}.css`
-          })
-          .then((output) => {
-            outputFile(output.css, `static/__generated/css/${hash}.css`);
-          })
+        outputFile(buildCssFile(`scripts/css/${file}.css`), `static/__generated/css/${hash}.css`);
       });
       this.toJsonExport("src/lib/__generated/hashes.json", hashes);
     } catch (err) {

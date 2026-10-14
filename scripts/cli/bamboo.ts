@@ -1,9 +1,7 @@
-import cssnano from "cssnano";
-import fs from "fs-extra";
+import fs from "fs";
 import handlebars from "handlebars";
-import postcss from "postcss";
-import atImport from "postcss-import";
 import UglyJS from "uglify-js";
+import { buildCssFile, outputFile } from "./builder.js";
 import { loader } from "./loader.js";
 import { parser } from "./parser.js";
 import {
@@ -42,7 +40,7 @@ function toTemplate(template: string, path: string, data: any): void {
       return JSON.stringify(input).replace(/\"/g, "'");
     });
     const output = handlebars.compile(template)(data);
-    fs.outputFileSync(path, output);
+    outputFile(output, path);
   } catch (err) {
     console.log(`[ERROR toTemplate]: [${JSON.stringify(data)}]${err}`);
   }
@@ -65,17 +63,9 @@ export default class Bamboo {
     let filterlist: List[] = []; // Initial filterlist content array
     let i18n: I18nData = {}; // Initial filterlist i18n attribute map
     // Build Assets and CSS
-    fs.copySync("scripts/legacy/asset", "static/legacy", { overwrite: true });
-    fs.copySync("data/img/glossary", "static/legacy/src/img", { overwrite: true });
-    postcss()
-      .use(atImport())
-      .use(cssnano({ preset: ["default", {  discardComments: { removeAll: true } }] }))
-      .process(fs.readFileSync("scripts/legacy/css/bamboo.css", "utf8"), {
-        from: "scripts/legacy/css/bamboo.css" 
-      })
-      .then((output) => {
-        fs.outputFileSync("static/legacy/src/css/bamboo.css", output.css);
-      });
+    fs.cpSync("scripts/legacy/asset", "static/legacy", { recursive: true });
+    fs.cpSync("data/img/glossary", "static/legacy/src/img", { recursive: true });
+    outputFile(buildCssFile("scripts/legacy/css/bamboo.css"), "static/legacy/src/css/bamboo.css");
     // Load pages and sidebar data
     const pageData = parser.parseEntry("page", "page", attrData, contentData);
     const sideData = pageData.content
@@ -175,11 +165,11 @@ export default class Bamboo {
         })),
         i18n: i18n,
       };
-      fs.outputFileSync(`static/legacy/src/js/app.${lang}.js`, `const data = ${JSON.stringify(fl)};`);
+      outputFile(`const data = ${JSON.stringify(fl)};`, `static/legacy/src/js/app.${lang}.js`);
       // Build filterlist app
       const appjs = fs.readFileSync("scripts/legacy/js/app.js", "utf8");
-      fs.outputFileSync("static/legacy/src/js/app.js", UglyJS.minify(appjs).code);
-      fs.copySync("scripts/legacy/js/mithril-2.3.3.min.js", "static/legacy/src/js/mithril.min.js", { overwrite: true });
+      outputFile(UglyJS.minify(appjs).code, "static/legacy/src/js/app.js");
+      fs.cpSync("scripts/legacy/js/mithril-2.3.3.min.js", "static/legacy/src/js/mithril.min.js");
       // Build filterlist page
       toTemplate(templates["app.html"], `static/legacy/${lang}/index.html`, {
         i18n: appConfig.app.i18n,

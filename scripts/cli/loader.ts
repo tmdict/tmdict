@@ -1,4 +1,4 @@
-import fs from "fs-extra";
+import fs from "fs";
 import { load } from "js-yaml";
 import { marked } from "marked";
 import path from "path";
