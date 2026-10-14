@@ -25,6 +25,18 @@ const appConfig = loader.loadConfig();
 const attrData: AttributeData = loader.loadAttrData(appConfig.paths);
 const contentData: ContentData = loader.loadContentData(appConfig.paths);
 
+// Fill site stats into page text, e.g. {{entries}} on the front page
+const siteStats: Record<string, number> = {
+  entries: Object.keys(attrData.glossary).length + Object.keys(attrData.profile).length,
+  sources: Object.keys(attrData.source).length,
+};
+contentData.page.forEach((page) => {
+  page.html = page.html.replace(/\{\{(\w+)\}\}/g, (token, key) => {
+    if (!(key in siteStats)) throw new Error(`Unknown placeholder ${token} in page "${page.data.id}"`);
+    return String(siteStats[key]);
+  });
+});
+
 // Init data
 const appData: AppData = {};
 const bookData: BookData = {};
