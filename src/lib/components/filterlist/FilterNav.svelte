@@ -1,6 +1,7 @@
 <script>
   import { slide } from "svelte/transition";
   import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import { onActivate } from "#lib/util/keyboard.js";
   import APP from "#lib/__generated/constants.json";
 
   let { lang, filterKey, filterValues, i18n } = $props();
@@ -22,7 +23,7 @@
         role="button"
         tabindex="0"
         onclick={() => { showFilter = !showFilter }}
-        onkeydown={() => { showFilter = !showFilter }}
+        onkeydown={onActivate(() => { showFilter = !showFilter })}
       >
         {APP.i18n[filterKey][lang]} 
         <span class="label">{#if showFilter}-{:else}+{/if}</span>
@@ -39,7 +40,7 @@
             role="button"
             tabindex="0"
             onclick={() => filterlist.updateQuickFilter(filterKey, item)}
-            onkeydown={() => filterlist.updateQuickFilter(filterKey, item)}
+            onkeydown={onActivate(() => filterlist.updateQuickFilter(filterKey, item))}
           >
             {i18n[filterKey][item][lang]}
           </div>
@@ -48,7 +49,7 @@
             role="button"
             tabindex="0"
             onclick={() => filterlist.updateCommonFilter(filterKey, item)}
-            onkeydown={() => filterlist.updateCommonFilter(filterKey, item)}
+            onkeydown={onActivate(() => filterlist.updateCommonFilter(filterKey, item))}
           ></div>
         </div>
       {/each}
@@ -56,7 +57,7 @@
         role="button"
         tabindex="0"
         onclick={() => filterlist.reset()}
-        onkeydown={() => filterlist.reset()}
+        onkeydown={onActivate(() => filterlist.reset())}
       >
         Clear
       </span>

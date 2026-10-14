@@ -1,6 +1,6 @@
 <script>
   import { slide } from "svelte/transition";
-  import APP from "#lib/__generated/constants.json";
+  import { onActivate } from "#lib/util/keyboard.js";
 
   let { lang, entry, i18n, expandAll = false } = $props();
 
@@ -49,7 +49,7 @@
       {#if i > 0}{", "}{/if}{i18n["work"][work][lang]}
     {/each}
   </div>
-  <div class="expand" onclick={preventDefault(() => toggleDetails())} onkeydown={toggleDetails} role="button" tabindex="0">
+  <div class="expand" onclick={preventDefault(() => toggleDetails())} onkeydown={onActivate(toggleDetails)} role="button" tabindex="0">
     {showDetail ? "-" : "+"}
   </div>
 </div>

@@ -1,5 +1,6 @@
 <script>
   import APP from "#lib/__generated/constants.json";
+  import { onActivate } from "#lib/util/keyboard.js";
 
   let { lang, data, language = [], gitUrl = "#", updateContentLang } = $props();
   let contentLang = $derived(lang);
@@ -35,7 +36,7 @@
           role="button"
           tabindex="0"
           onclick={() => updateLang(l)}
-          onkeydown={() => updateLang(l)}
+          onkeydown={onActivate(() => updateLang(l))}
         >
           {APP.lang[l].name}
         </span> ]{" "}

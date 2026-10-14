@@ -1,7 +1,6 @@
 <script>
   import Top from "#lib/components/Top.svelte";
   import Footer from "#lib/components/Footer.svelte";
-  import { store } from "#lib/util/stores.svelte.js"
   import APP from "#lib/__generated/constants.json";
   import PAGES from "#lib/__generated/pages.json";
   import profileBanner from "#lib/img/banner_profile.png?enhanced";

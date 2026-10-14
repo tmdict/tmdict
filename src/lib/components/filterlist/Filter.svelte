@@ -1,6 +1,6 @@
 <script>
-  import { createEventDispatcher } from "svelte";
   import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import { onActivate } from "#lib/util/keyboard.js";
   import APP from "#lib/__generated/constants.json";
 
   let { lang, type, filterValues, i18n, expandFilter = $bindable() } = $props();
@@ -43,7 +43,7 @@
       role="button"
       tabindex="0"
       onclick={() => expandFilter = !expandFilter}
-      onkeydown={() => expandFilter = !expandFilter}
+      onkeydown={onActivate(() => expandFilter = !expandFilter)}
     >
       <h6>
         {APP.i18n[filterKey][lang]}
@@ -56,7 +56,7 @@
           role="button"
           tabindex="0"
           onclick={() => filterlist.resetByType(filterKey)}
-          onkeydown={() => filterlist.resetByType(filterKey)}
+          onkeydown={onActivate(() => filterlist.resetByType(filterKey))}
         >
           all
         </div>
@@ -69,7 +69,7 @@
               role="button"
               tabindex="0"
               onclick={() => filterlist.updateQuickFilter(filterKey, filterValue)}
-              onkeydown={() => filterlist.updateQuickFilter(filterKey, filterValue)}
+              onkeydown={onActivate(() => filterlist.updateQuickFilter(filterKey, filterValue))}
             >
               {i18n[filterKey][filterValue][lang]}
             </div>
@@ -81,7 +81,7 @@
           role="button"
           tabindex="0"
           onclick={() => filterlist.reset()}
-          onkeydown={() => filterlist.reset()}
+          onkeydown={onActivate(() => filterlist.reset())}
         >
           reset all
         </div>

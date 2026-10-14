@@ -2,6 +2,7 @@
   import { browser } from "$app/env";
   import Fuse from "fuse.js";
   import { highlight } from "#lib/util/highlight.js";
+  import { onActivate } from "#lib/util/keyboard.js";
   import APP from "#lib/__generated/constants.json";
   import SEARCH_DATA from "#lib/__generated/data/search.json";
 
@@ -96,10 +97,10 @@
           currentFilter = filter;
           currentPage = 1;
         }}
-        onkeydown={() => {
+        onkeydown={onActivate(() => {
           currentFilter = filter;
           currentPage = 1;
-        }}
+        })}
       >
         {APP.lang[filter].name} 
         <span class="count">(<span class="number">{filters[filter]}</span>)</span>
@@ -114,10 +115,10 @@
         currentFilter = "";
         currentPage = 1;
       }}
-      onkeydown={() => {
+      onkeydown={onActivate(() => {
         currentFilter = "";
         currentPage = 1;
-      }}
+      })}
     >
       All
     </span>

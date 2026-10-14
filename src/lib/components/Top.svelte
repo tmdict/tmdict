@@ -5,6 +5,7 @@
   import { afterNavigate } from "$app/navigation";
   import { page } from "$app/state";
   import { store } from "#lib/util/stores.svelte.js";
+  import { onActivate } from "#lib/util/keyboard.js";
   import APP from "#lib/__generated/constants.json";
   import topImgBamboo from "#lib/img/top.png?enhanced";
   import topImgChaldea from "#lib/img/top2.png?enhanced";
@@ -56,7 +57,7 @@
         role="button"
         tabindex="0"
         onclick={toggleDarkMode}
-        onkeydown={toggleDarkMode}
+        onkeydown={onActivate(toggleDarkMode)}
       >
         {#if store.theme !== "chaldea"}
           <ToggleLight />

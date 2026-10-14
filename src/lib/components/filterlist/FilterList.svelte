@@ -9,6 +9,7 @@
   import { store } from "#lib/util/stores.svelte.js";
   import { highlight } from "#lib/util/highlight.js";
   import { filterlist } from "#lib/util/filterlist.svelte.js"
+  import { onActivate } from "#lib/util/keyboard.js";
   import APP from "#lib/__generated/constants.json";
 
   let { lang, data } = $props();
@@ -105,7 +106,7 @@
       role="button"
       tabindex="0"
       onclick={() => store.showfilter = !store.showfilter}
-      onkeydown={() => store.showfilter = !store.showfilter}
+      onkeydown={onActivate(() => store.showfilter = !store.showfilter)}
     >
       Filters
     </div>

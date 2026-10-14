@@ -3,6 +3,7 @@
   import ListProfileEntry from "#lib/components/filterlist/ListProfileEntry.svelte";
   import SortHeader from "#lib/components/filterlist/SortHeader.svelte";
   import APP from "#lib/__generated/constants.json";
+  import { onActivate } from "#lib/util/keyboard.js";
 
   let { lang, listType, entryList, i18n, expandFilter = $bindable() } = $props();
 
@@ -52,7 +53,7 @@
         role="button"
         tabindex="0"
         onclick={() => expandFilter = !expandFilter}
-        onkeydown={() => expandFilter = !expandFilter}
+        onkeydown={onActivate(() => expandFilter = !expandFilter)}
       >
         <span class="highlight">{APP.i18n.source[lang]}</span> +
       </div>
@@ -63,7 +64,7 @@
         role="button"
         tabindex="0"
         onclick={() => (expandAll = !expandAll)}
-        onkeydown={() => (expandAll = !expandAll)}
+        onkeydown={onActivate(() => (expandAll = !expandAll))}
       >
         {expandAll ? `${APP.i18n.expand[lang]} -` : `${APP.i18n.expand[lang]} +`}
       </div>

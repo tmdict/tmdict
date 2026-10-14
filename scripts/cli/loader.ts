@@ -1,6 +1,6 @@
 import fs from "fs-extra";
+import { load } from "js-yaml";
 import { marked } from "marked";
-import matter from "gray-matter";
 import path from "path";
 
 import { AppPaths } from "./types.js";
@@ -14,10 +14,13 @@ function loadJson(p: string): any {
 /** Reads and parses a MD file with front matter, returns as a JSON object */
 function loadMarkdown(p: string): any {
   const f: string = fs.readFileSync(p, "utf8");
-  const data = matter(f);
+  // Front matter: a YAML block between --- lines at the top of the file
+  const fm = /^\uFEFF?---\r?\n([\s\S]*?)\r?\n---[ \t]*(?:\r?\n|$)/.exec(f);
+  const data = fm ? (load(fm[1]) ?? {}) : {};
+  const content = fm ? f.slice(fm[0].length) : f;
   // Set Markdown options
   marked.setOptions({ breaks: true });
-  return { ...data, html: marked(data.content) };
+  return { data, content, html: marked(content) };
 }
 
 /**

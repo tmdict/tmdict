@@ -6,7 +6,7 @@
   "scripts": {
     "build": "npm run clean && npm run compile && vite build",
     "clean": "rimraf bin build .svelte-kit src/lib/__generated static/__generated static/legacy",
-    "clean:deep": "npm run clean && rimraf node_modules .svelte-kit",
+    "clean:deep": "npm run clean && rimraf node_modules",
     "compile": "tsc -p ./scripts && node bin/main.js",
     "dev": "npm run compile && vite dev",
     "prepare": "svelte-kit sync || echo ''",
@@ -23,8 +23,8 @@
     "cssnano": "^7.1.8",
     "fs-extra": "^11.4.1",
     "fuse.js": "^7.5.0",
-    "gray-matter": "^4.0.3",
     "handlebars": "^4.7.10",
+    "js-yaml": "^5.4.3",
     "marked": "^18.1.1",
     "postcss": "^8.5.30",
     "postcss-import": "^17.0.1",

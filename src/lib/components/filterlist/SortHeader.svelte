@@ -1,5 +1,6 @@
 <script>
   import APP from "#lib/__generated/constants.json";
+  import { onActivate } from "#lib/util/keyboard.js";
 
   let {
     lang,
@@ -24,7 +25,7 @@
   role="button"
   tabindex="0"
   onclick={() => updateSort(headerId)}
-  onkeydown={() => updateSort(headerId)}
+  onkeydown={onActivate(() => updateSort(headerId))}
 >
   {APP.i18n[headerId][lang]}
   {sortBy === headerId ? ` ${sortOrder ? "▲" : "▼"}` : ""}
