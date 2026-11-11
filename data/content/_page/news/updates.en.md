@@ -19,7 +19,7 @@ We’ve added *Fate/Grand Order Original setting material*, a collection of earl
 
 ### 2025-08-15
 
-We’ve recently launched a small app for the game AFK Journey: [stargazer.tmdict.com](https://stargazer.tmdict.com/). Stargazer is an AFKJ arena simulator and planning tool. It lets you experiment with different hero positions and team compositions on a hexagonal grid, and simulates various in-game mechanics like pathfinding and hero skills, just like the game’s battle arena!
+We’ve recently launched a small app for the game AFK Journey: [afkstargazer.com](https://afkstargazer.com/). Stargazer is an AFKJ arena simulator and planning tool. It lets you experiment with different hero positions and team compositions on a hexagonal grid, and simulates various in-game mechanics like pathfinding and hero skills, just like the game’s battle arena!
 
 ### 2025-05-18
 

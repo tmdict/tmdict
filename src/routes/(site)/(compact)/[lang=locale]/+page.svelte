@@ -50,7 +50,7 @@
   <div>{@html PAGES.collaborate.i18n[data.lang].html}</div>
 </div>
 
-<a class="project" href="https://stargazer.tmdict.com/" aria-label="Stargazer">
+<a class="project" href="https://afkstargazer.com/" aria-label="Stargazer">
   <enhanced:img class="center img" src={afkj} title="Stargazer" alt="Stargazer" />
 </a>
 <a class="project" href="https://mhy.tmdict.com/" aria-label="mHY一图流">

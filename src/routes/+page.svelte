@@ -25,7 +25,7 @@
 
 <div id="banners">
   <div class="banner-block">
-    <a class="project" href="https://stargazer.tmdict.com/" aria-label="Stargazer">
+    <a class="project" href="https://afkstargazer.com/" aria-label="Stargazer">
       <enhanced:img src={afkj} title="Stargazer" alt="Stargazer" style="display: block;" />
     </a>
   </div>
