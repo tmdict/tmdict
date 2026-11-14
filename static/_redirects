@@ -1,1 +1,6 @@
 https://tmdict.netlify.app/* https://www.tmdict.com/:splat 301!
+https://chaldea.tmdict.com/servant/* https://www.tmdict.com/en/profile/:splat 301!
+https://chaldea.tmdict.com/profile/* https://www.tmdict.com/en/profile/:splat 301!
+https://chaldea.tmdict.com/glossary/* https://www.tmdict.com/en/glossary 301!
+https://chaldea.tmdict.com/ https://www.tmdict.com/en/profile/ 301!
+https://chaldea.tmdict.com/* https://www.tmdict.com/ 301!
